@@ -1,13 +1,7 @@
-# Makefile - CEmestre Etapa 3 (Prolog)
-#
-# Objetivos:
-#   make        -> carga main.pl y los modulos sin ejecutar nada (revisa sintaxis)
-#   make run    -> ejecuta con las rutas por defecto de main.pl
-#   make test   -> corre todas las pruebas de tests/ (plunit)
-#
-# Requiere SWI-Prolog (https://www.swi-prolog.org) con `swipl` en el PATH.
-# En Windows correr desde Git Bash, igual que las etapas anteriores.
-# Las pruebas se corren desde esta carpeta (usan rutas relativas a data/).
+# Requiere SWI-Prolog con `swipl` en el PATH. Correr desde esta carpeta.
+#   make       -> carga los modulos (revisa la sintaxis)
+#   make run   -> ejecuta con los archivos de data/
+#   make test  -> corre todas las suites de tests/
 
 SWIPL = swipl
 
@@ -20,7 +14,7 @@ run:
 	$(SWIPL) main.pl
 
 test:
-	@for t in tests/test_*.pl; do \
+	@estado=0; for t in tests/test_*.pl; do \
 	  echo "== $$t"; \
-	  $(SWIPL) -q -g run_tests -t halt $$t || exit 1; \
-	done
+	  $(SWIPL) -q -g run_tests -t halt $$t || estado=1; \
+	done; exit $$estado

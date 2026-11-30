@@ -4,29 +4,12 @@
 #include "cJSON.h"
 #include "../include/carga.h"
 
-/*
- * Modulo: Estructuras, constantes y carga de archivos
- * Responsable: Jose
- *
- * Formato de entrada: JSON (catalogo.json, historial.json), parseado con
- * cJSON (vendorizada en lib/cjson/, ver lib/cjson/README.md). El esquema
- * completo (nombres de campo, anidamiento de grupos/bloques) esta
- * documentado en data/data_doc.md; los nombres de campo del JSON son
- * identicos a los del struct, asi que el mapeo es directo.
- */
+/* Carga del catalogo y del historial desde JSON con cJSON. El esquema esta
+ * en data/data_doc.md. */
 
-/* ---------------------------------------------------------------------
- * Helpers privados de este modulo (no van en carga.h porque nadie mas
- * los necesita).
- * --------------------------------------------------------------------- */
-
-/* Lee todo el contenido de 'ruta' a un buffer nuevo terminado en '\0'.
- * El buffer se reserva con malloc y el llamador debe liberarlo con free().
- * Retorna NULL si el archivo no existe, esta vacio, o supera
- * MAX_TAMANO_JSON (para no reservar memoria sin limite con un archivo
- * corrupto o gigante). Se abre en modo binario ("rb") para que el tamano
- * que da ftell() coincida exacto con lo que se lee despues; en Windows,
- * el modo texto convierte saltos de linea y desalinea esa cuenta. */
+/* Lee el archivo completo a un buffer que se libera con free(). Retorna NULL
+ * si no existe, esta vacio o supera MAX_TAMANO_JSON. Se abre en modo binario
+ * para que el tamano de ftell() coincida con lo leido en Windows. */
 static char *leer_archivo_completo(const char *ruta) {
     FILE *archivo = fopen(ruta, "rb");
     if (archivo == NULL) {
@@ -55,19 +38,13 @@ static char *leer_archivo_completo(const char *ruta) {
     return buffer;
 }
 
-/* Copia 'origen' a 'destino' sin desbordar el buffer. 'tamano_destino' es
- * el tamano total del buffer (incluyendo el espacio para el '\0'). */
+/* strncpy que siempre termina en '\0'. */
 static void copiar_seguro(char *destino, const char *origen, size_t tamano_destino) {
     strncpy(destino, origen, tamano_destino - 1);
     destino[tamano_destino - 1] = '\0';
 }
 
-/* Copia hasta 'limite' strings de 'array_json' a 'destino[i]' (cada uno de
- * MAX_LONG_CODIGO bytes). Se usa para requisitos, correquisitos y
- * aprobados: los tres son, en el fondo, "una lista de codigos de curso".
- * Si 'array_json' no existe o no es un arreglo, cJSON_ArrayForEach no
- * itera nada y 'cantidad' queda en 0 (no es un error: significa lista
- * vacia). Los elementos que no sean string se ignoran. */
+/* Copia una lista de codigos de curso. Si el arreglo no existe queda vacia. */
 static void cargar_lista_codigos(const cJSON *array_json, char destino[][MAX_LONG_CODIGO], int limite, int *cantidad) {
     const cJSON *item = NULL;
 
@@ -102,14 +79,10 @@ static int cargar_curso(const cJSON *curso_json, Curso *curso) {
     curso->creditos = creditos->valueint;
     copiar_seguro(curso->area, area->valuestring, MAX_LONG_AREA);
 
-    /* choca_con_otro y matriculable no vienen en el archivo de entrada:
-     * los calculan los modulos de choques y requisitos mas adelante. Se
-     * inicializan en 0 aqui para que el struct nunca quede con basura. */
+    /* Los calculan despues los modulos de choques y requisitos. */
     curso->choca_con_otro = 0;
     curso->matriculable = 0;
 
-    /* carreras: arreglo corto (maximo MAX_CARRERAS), se copia igual que
-     * requisitos/correquisitos pero con su propio tamano de string. */
     curso->cantidad_carreras = 0;
     const cJSON *carreras_json = cJSON_GetObjectItemCaseSensitive(curso_json, "carreras");
     const cJSON *carrera_item = NULL;
@@ -128,8 +101,6 @@ static int cargar_curso(const cJSON *curso_json, Curso *curso) {
     cargar_lista_codigos(cJSON_GetObjectItemCaseSensitive(curso_json, "correquisitos"),
                           curso->correquisitos, MAX_REQ, &curso->cantidad_correquisitos);
 
-    /* grupos: cada uno tiene un numero y su propio arreglo de bloques de
-     * horario, asi que se recorren en un doble ciclo. */
     curso->cantidad_grupos = 0;
     const cJSON *grupos_json = cJSON_GetObjectItemCaseSensitive(curso_json, "grupos");
     const cJSON *grupo_json = NULL;
@@ -155,8 +126,7 @@ static int cargar_curso(const cJSON *curso_json, Curso *curso) {
             const cJSON *hora_inicio = cJSON_GetObjectItemCaseSensitive(bloque_json, "hora_inicio");
             const cJSON *hora_fin = cJSON_GetObjectItemCaseSensitive(bloque_json, "hora_fin");
 
-            /* 'dia' es un solo caracter ('L','K','M','J','V','S'), pero en
-             * JSON solo existe el tipo string: se toma el primer char. */
+            /* En el JSON el dia es un string de un caracter. */
             bloque->dia = (cJSON_IsString(dia) && dia->valuestring[0] != '\0') ? dia->valuestring[0] : '\0';
             bloque->hora_inicio = cJSON_IsNumber(hora_inicio) ? hora_inicio->valueint : 0;
             bloque->hora_fin = cJSON_IsNumber(hora_fin) ? hora_fin->valueint : 0;
@@ -169,10 +139,6 @@ static int cargar_curso(const cJSON *curso_json, Curso *curso) {
 
     return EXITO;
 }
-
-/* ---------------------------------------------------------------------
- * Funciones publicas (declaradas en carga.h)
- * --------------------------------------------------------------------- */
 
 int cargar_catalogo(const char *ruta, Catalogo *catalogo) {
     if (ruta == NULL || catalogo == NULL) {
@@ -249,9 +215,7 @@ void liberar_catalogo(Catalogo *catalogo) {
     if (catalogo == NULL) {
         return;
     }
-    /* Catalogo solo usa arreglos estaticos (ver estructuras.h), no hay
-     * memoria dinamica que liberar. Reiniciar el contador basta para
-     * dejarlo en un estado limpio y reutilizable. */
+    /* Solo hay arreglos estaticos: basta con reiniciar el contador. */
     catalogo->cantidad_cursos = 0;
 }
 
@@ -259,7 +223,5 @@ void liberar_historial(Historial *historial) {
     if (historial == NULL) {
         return;
     }
-    /* Mismo caso que liberar_catalogo: Historial tambien es un arreglo
-     * estatico, no hay nada reservado dinamicamente. */
     historial->cantidad_aprobados = 0;
 }

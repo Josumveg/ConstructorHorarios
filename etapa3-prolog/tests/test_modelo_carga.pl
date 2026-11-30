@@ -1,5 +1,4 @@
-% Pruebas del modelo y la carga (Jose).
-% Correr desde etapa3-prolog/: swipl -q -g run_tests -t halt tests/test_modelo_carga.pl
+% Pruebas del modelo y la carga.
 
 :- use_module(library(plunit)).
 :- use_module('../src/modelo').
@@ -52,16 +51,19 @@ test(cargar_dos_veces_no_duplica) :-
     findall(Id, combinacion(Id, _), Ids),
     length(Ids, 5).
 
-% El error debe venir de la carga, no del "pendiente" del esqueleto.
-test(archivo_inexistente) :-
-    catch(cargar_combinaciones('no_existe.json'), error(Formal, _), true),
-    nonvar(Formal),
-    Formal \= pendiente(_, _).
+test(archivo_inexistente, [error(existence_error(source_sink, _))]) :-
+    cargar_combinaciones('no_existe.json').
 
-test(curso_sin_area) :-
-    catch(json_a_curso(_{curso: "CE1106", grupo: 1, creditos: 3, carreras: []}, _),
-          error(Formal, _), true),
-    nonvar(Formal),
-    Formal \= pendiente(_, _).
+test(politica_inexistente, [error(existence_error(source_sink, _))]) :-
+    cargar_politica('no_existe.pl').
+
+test(politica_con_error_de_sintaxis, [error(syntax_error(_))]) :-
+    tmp_file_stream(text, Ruta, Flujo),
+    write(Flujo, 'max_cursos_area(2.'),
+    close(Flujo),
+    cargar_politica(Ruta).
+
+test(curso_sin_area, [error(existence_error(campo, area))]) :-
+    json_a_curso(_{curso: "CE1106", grupo: 1, creditos: 3, carreras: []}, _).
 
 :- end_tests(carga).

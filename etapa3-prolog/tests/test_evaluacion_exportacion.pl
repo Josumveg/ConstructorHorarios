@@ -1,25 +1,18 @@
-% Pruebas del recorrido y la exportacion (Sebastian).
-% Correr desde etapa3-prolog/: swipl -q -g run_tests -t halt tests/test_evaluacion_exportacion.pl
-% Los ejemplos y sus resultados estan explicados en tests/ejemplos.pl.
+% Pruebas del recorrido y la exportacion.
 
 :- use_module(library(plunit)).
 :- use_module(library(http/json)).
 :- use_module('../src/modelo').
+:- use_module('../src/carga').
 :- use_module('../src/evaluacion').
 :- use_module('../src/exportacion').
 :- use_module(ejemplos).
 
-% Estas pruebas no usan carga.pl: dejan los ejemplos como hechos
-% combinacion/2 por su cuenta (el assertz es solo de la prueba).
 cargar_ejemplos :-
-    forall(ejemplo(Id, _, Cursos), assertz(modelo:combinacion(Id, Cursos))).
+    ruta_ejemplo('combinaciones_ejemplo.json', Ruta),
+    cargar_combinaciones(Ruta).
 
-limpiar_ejemplos :-
-    retractall(modelo:combinacion(_, _)).
-
-:- begin_tests(evaluacion,
-               [ setup((politica_ejemplo, cargar_ejemplos)),
-                 cleanup(limpiar_ejemplos) ]).
+:- begin_tests(evaluacion, [setup((politica_ejemplo, cargar_ejemplos))]).
 
 test(evaluar_combinacion_que_cumple) :-
     ejemplo(1, _, Cursos),
@@ -61,6 +54,10 @@ test(resultado_que_cumple_tiene_razon_null) :-
     D.cumple == true,
     D.razon == null,
     D.cursos_a_quitar == [].
+
+test(razon_de_una_regla_nueva) :-
+    resultado_a_dict(resultado(1, [], false, regla_nueva, []), D),
+    D.razon == "regla_nueva".
 
 test(exportar_y_leer_de_vuelta) :-
     ejemplo(3, _, Cursos),

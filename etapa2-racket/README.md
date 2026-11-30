@@ -61,7 +61,7 @@ flowchart TD
 │   ├── generacion.rkt       # opciones -> stream de combinaciones, con poda
 │   ├── filtros.rkt           # filtros genéricos y filtro de créditos
 │   └── exportacion.rkt       # stream de combinaciones -> JSON
-├── tests/                    # una suite rackunit por módulo (56 pruebas)
+├── tests/                    # una suite rackunit por módulo (59 pruebas)
 ├── data/
 │   ├── catalogo_salida.json  # entrada: salida de la etapa 1
 │   ├── preferencias.json     # entrada: preferencias del estudiante
@@ -147,7 +147,7 @@ Requiere [Racket](https://racket-lang.org) con `racket` y `raco` en el PATH, y
 ```bash
 make          # compila
 make run      # ejecuta con los archivos de data/
-make test     # corre las 56 pruebas
+make test     # corre las 59 pruebas
 make exe      # genera bin/cemestre-racket, el ejecutable
 ```
 
@@ -285,6 +285,7 @@ Ejemplo (fragmento de la salida real; los campos salen en orden alfabético):
     "creditos_totales": 9,
     "selecciones": [
       {
+        "area": "industrial",
         "bloques": [ { "dia": "M", "hora_fin": 1120, "hora_inicio": 730 } ],
         "carreras": [ "Ingeniería en Producción Industrial" ],
         "creditos": 3,
@@ -292,6 +293,7 @@ Ejemplo (fragmento de la salida real; los campos salen en orden alfabético):
         "grupo": 1
       },
       {
+        "area": "fisica_quimica",
         "bloques": [ { "dia": "M", "hora_fin": 1450, "hora_inicio": 1300 },
                      { "dia": "V", "hora_fin": 1450, "hora_inicio": 1300 } ],
         "carreras": [ "Ingeniería en Producción Industrial" ],
@@ -300,6 +302,7 @@ Ejemplo (fragmento de la salida real; los campos salen en orden alfabético):
         "grupo": 2
       },
       {
+        "area": "fisica_quimica",
         "bloques": [ { "dia": "M", "hora_fin": 1650, "hora_inicio": 1500 },
                      { "dia": "V", "hora_fin": 1650, "hora_inicio": 1500 } ],
         "carreras": [ "Ingeniería en Producción Industrial" ],
