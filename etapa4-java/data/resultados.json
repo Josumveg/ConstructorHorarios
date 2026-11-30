@@ -1,0 +1,704 @@
+{
+  "combinaciones": [
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":1,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":2,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":3,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":4,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":5,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":6,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":7,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":8,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":9,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":10,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":11,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":12,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":13,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":14,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":15,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":16,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":17,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":18,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":19,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":3},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": [],
+      "id":20,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CI1106","grupo":3},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":21,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"QU1107","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":22,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":23,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":24,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":25,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":26,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":27,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["MI2101", "QU1107", "FI2103" ],
+      "id":28,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":29,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":3}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["MI2101", "QU1107", "FI2103" ],
+      "id":30,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":31,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"QU1107","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":32,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":33,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "FI2103" ],
+      "id":34,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "QU1107" ],
+      "id":35,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":36,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":37,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":38,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":39,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":1}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":40,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "FI2103" ],
+      "id":41,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "QU1107" ],
+      "id":42,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "QU1107" ],
+      "id":43,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":1},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":1},
+	{"curso":"QU1107","grupo":3}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":44,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":45,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":46,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":47,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["MI2101", "QU1107", "FI2103" ],
+      "id":48,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":true,
+      "cursos_a_quitar": [],
+      "id":49,
+      "razon":null,
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["MI2101", "QU1107", "FI2103" ],
+      "id":50,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":51,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "FI2103" ],
+      "id":52,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "QU1107" ],
+      "id":53,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":1},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":54,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":55,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "FI2103" ],
+      "id":56,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "QU1107" ],
+      "id":57,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "MI2101", "QU1107" ],
+      "id":58,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":2},
+	{"curso":"MI2101","grupo":2},
+	{"curso":"QU1107","grupo":3}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":59,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":3},
+	{"curso":"QU1107","grupo":2},
+	{"curso":"FI2103","grupo":2}
+      ]
+    },
+    {
+      "cumple":false,
+      "cursos_a_quitar": ["CI1106", "QU1107", "FI2103" ],
+      "id":60,
+      "razon":"balance_carreras",
+      "selecciones": [
+	{"curso":"CE1106","grupo":2},
+	{"curso":"CI1106","grupo":3},
+	{"curso":"QU1107","grupo":3},
+	{"curso":"FI2103","grupo":2}
+      ]
+    }
+  ]
+}

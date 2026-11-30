@@ -361,10 +361,11 @@ documento en UTF-8 con `json_write_dict/3`.
   SWI-Prolog lo genera con `library(http/json)`.
 - **Campos del enunciado.** `selecciones` (pares `curso` y `grupo`), `cumple` y
   `razon`.
-- **Campos agregados.** `id`, la posición en el archivo de Racket, para que
-  Java cruce cada resultado con la combinación que ya tiene créditos y bloques,
-  sin repetirlos aquí; y `cursos_a_quitar`, el resultado del criterio de grupos
-  de 4.
+- **Campos agregados.** `id`, la posición en el archivo de Racket, que
+  identifica cada combinación en la interfaz de Java y permite rastrearla hasta
+  la etapa anterior; y `cursos_a_quitar`, el resultado del criterio de grupos
+  de 4. Los créditos y bloques no se repiten: Java los toma del catálogo de C
+  con el código y el número de grupo.
 
 ## 2.3 Representación de datos y predicados principales
 
