@@ -1,6 +1,4 @@
-% Pruebas del curso a quitar, criterio de grupos de 4 (Javier).
-% Correr desde etapa3-prolog/: swipl -q -g run_tests -t halt tests/test_sugerencia.pl
-% Los ejemplos y sus resultados estan explicados en tests/ejemplos.pl.
+% Pruebas del curso a quitar.
 
 :- use_module(library(plunit)).
 :- use_module('../src/modelo').

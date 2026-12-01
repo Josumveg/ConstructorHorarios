@@ -5,36 +5,15 @@
                      ruta_ejemplo/2,
                      politica_ejemplo/0]).
 
-% Datos de prueba compartidos por todas las suites de tests/.
+% Datos de prueba: las 5 combinaciones de combinaciones_ejemplo.json, con la
+% politica de data/politica.pl.
+%   a_cumple            cumple
+%   b_balance           todos los cursos son de una sola carrera
+%   c_area              3 cursos de fisica_quimica
+%   d_incompatibilidad  trae CI1407 y CI1106
+%   e_orden             viola balance y area: la razon depende del orden
 %
-% Son las 5 combinaciones de tests/combinaciones_ejemplo.json con la politica de
-% data/politica.pl (CE max 70%, PI max 70%, maximo 2 cursos por area, 4 pares
-% incompatibles, orden balance_carreras, limite_area, incompatibilidad). El
-% resultado esperado se puede calcular a mano. Un curso compartido reparte
-% sus creditos en partes iguales entre sus carreras.
-%
-%   1 a_cumple            CE1106 (CE, 3) + MI2101 (PI, 3)
-%                         CE 50%, PI 50%: cumple.
-%   2 b_balance           MI2101 + QU1107 + CI1106, los tres solo PI
-%                         PI 100% > 70%: balance_carreras. Quitar un curso
-%                         no ayuda (sigue siendo solo PI).
-%   3 c_area              CE1106 (CE, 3) + QU1106, FI1101 (compartidos, 3)
-%                         + FI1201 (compartido, 1)
-%                         CE 65%, PI 35%: balance bien. 3 cursos de
-%                         fisica_quimica > 2: limite_area. Quitar FI1201
-%                         lo arregla; quitar QU1106 o FI1101 deja CE en
-%                         71.4% (balance); quitar CE1106 deja 3 de
-%                         fisica_quimica.
-%   4 d_incompatibilidad  CI1407 (CE, 2) + CI1106 (PI, 2) + MA1102 (comp., 4)
-%                         balance y area bien, pero CI1407 y CI1106 son un
-%                         par incompatible. Quitar cualquiera de los dos
-%                         lo arregla; quitar MA1102 no.
-%   5 e_orden             QU1107 + FI2103 + QU1104, los tres solo PI y de
-%                         fisica_quimica: viola balance_carreras Y
-%                         limite_area. La razon depende del orden.
-%
-% Los acentos van como escapes hexadecimales (\x00ED\ y \x00F3\) para no depender del encoding
-% de este archivo.
+% Los acentos van escapados para no depender del encoding del archivo.
 
 carrera(ce, 'Ingenier\x00ED\a en Computadores').
 carrera(pi, 'Ingenier\x00ED\a en Producci\x00F3\n Industrial').
@@ -73,8 +52,7 @@ esperado(c_area, false, limite_area, ['FI1201']).
 esperado(d_incompatibilidad, false, incompatibilidad, ['CI1407', 'CI1106']).
 esperado(e_orden, false, balance_carreras, []).
 
-% ruta_datos(+Archivo, -Ruta): ruta absoluta de un archivo de data/, sin
-% depender de la carpeta desde donde se corran las pruebas.
+% ruta_datos(+Archivo, -Ruta): ruta absoluta de un archivo de data/
 ruta_datos(Archivo, Ruta) :-
     module_property(ejemplos, file(Fuente)),
     file_directory_name(Fuente, DirTests),
@@ -87,8 +65,7 @@ ruta_ejemplo(Archivo, Ruta) :-
     file_directory_name(Fuente, DirTests),
     atomic_list_concat([DirTests, '/', Archivo], Ruta).
 
-% Carga data/politica.pl en user, sin pasar por carga.pl (asi las pruebas
-% de las reglas no dependen de que la carga este lista).
+% Carga data/politica.pl en user, sin pasar por carga.pl.
 politica_ejemplo :-
     ruta_datos('politica.pl', Ruta),
     consult(user:Ruta).

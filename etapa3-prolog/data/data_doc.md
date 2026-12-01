@@ -10,11 +10,8 @@ Prolog** porque el enunciado pide "los parámetros como hechos".
 | `politica.pl` | Entrada. Parámetros de las tres reglas como hechos. | El equipo (a mano) |
 | `resultados.json` | Salida. Contrato con la etapa 4 (Java). | `main.pl` |
 
-> **Estado de `combinaciones.json`:** es la copia de la salida real de la
-> etapa 2 (60 combinaciones, con el catálogo de 8 semestres y `area`). Las
-> pruebas no dependen de este archivo: usan un ejemplo de 5 combinaciones en
-> `tests/combinaciones_ejemplo.json` (una cumple, cuatro incumplen, ver
-> `tests/ejemplos.pl`).
+> `combinaciones.json` es la salida real de la etapa 2. Las pruebas usan un
+> ejemplo aparte, `tests/combinaciones_ejemplo.json`.
 
 ## `combinaciones.json` (entrada)
 
@@ -48,6 +45,10 @@ Un curso sin `area` es un error de formato: la carga debe decir cuál falta.
 
 Hechos de Prolog. Se carga con `cargar_politica/1`. Los valores se pueden
 modificar en la defensa sin tocar el código.
+
+`par_incompatible/2` puede no aparecer (ningún par). Los otros tres hechos son
+obligatorios: si falta alguno, o el archivo tiene un error de sintaxis, la
+carga se detiene con un mensaje.
 
 | Hecho | Significado |
 |---|---|

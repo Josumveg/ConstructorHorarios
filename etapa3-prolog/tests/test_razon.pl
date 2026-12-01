@@ -1,6 +1,4 @@
-% Pruebas de la razon de rechazo (Javier).
-% Correr desde etapa3-prolog/: swipl -q -g run_tests -t halt tests/test_razon.pl
-% Los ejemplos y sus resultados estan explicados en tests/ejemplos.pl.
+% Pruebas de la razon de rechazo.
 
 :- use_module(library(plunit)).
 :- use_module('../src/modelo').
@@ -9,7 +7,6 @@
 
 :- begin_tests(razon, [setup(politica_ejemplo)]).
 
-% primera_violacion/2 es determinista: una sola razon por combinacion.
 test(razon_balance, [true(R == balance_carreras)]) :-
     ejemplo(2, _, Cursos),
     primera_violacion(Cursos, R).

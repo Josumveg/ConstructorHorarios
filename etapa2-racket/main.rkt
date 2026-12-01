@@ -1,13 +1,6 @@
 #lang racket
 
-;; Punto de entrada de la etapa 2. Integracion de los modulos:
-;;
-;;   leer catalogo + preferencias  (Jose)
-;;     -> construir cursos candidatos     (Pablo)
-;;     -> generar combinaciones sin choques, como stream  (Javier, con
-;;        choques.rkt de Pablo)
-;;     -> filtrar por rango de creditos   (Sebastian)
-;;     -> exportar a JSON                 (Sebastian)
+;; Punto de entrada de la etapa 2.
 ;;
 ;; Uso:
 ;;   racket main.rkt [catalogo] [preferencias] [salida]
