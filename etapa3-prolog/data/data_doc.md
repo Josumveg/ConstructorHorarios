@@ -90,7 +90,7 @@ Campos agregados (justificados en el README, sección 2.2.3):
 
 | Campo | Por qué |
 |---|---|
-| `id` | Posición de la combinación en el archivo de Racket (desde 1). Java puede cruzar el resultado con esa combinación, que sí trae bloques y créditos, sin que esta etapa los repita. |
+| `id` | Posición de la combinación en el archivo de Racket (desde 1). Identifica cada combinación en la interfaz de Java. Los bloques y créditos no se repiten: Java los toma del catálogo de C. |
 | `cursos_a_quitar` | Criterio de grupos de 4: códigos de los cursos que, quitados de uno en uno, dejan la combinación cumpliendo todas las reglas. `[]` si cumple o si ninguno la arregla por sí solo. |
 
 Si no hay combinaciones, el archivo igual es JSON válido:
