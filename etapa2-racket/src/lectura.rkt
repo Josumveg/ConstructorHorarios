@@ -1,15 +1,7 @@
 #lang racket
 
-;; Modulo: Lectura del catalogo y de las preferencias
-;; Responsable: Jose
-;;
-;; Pasa los dos JSON de entrada (esquema en data/data_doc.md) a los structs
-;; de tipos.rkt. Es el unico modulo que trabaja con jsexpr, el resto del
-;; programa solo ve structs.
-;;
-;; Del catalogo solo se leen codigo, creditos, carreras, grupos y
-;; matriculable. Lo demas (nombre, requisitos, choca_con_otro, ciclos...)
-;; se ignora.
+;; Pasa los JSON de entrada (data/data_doc.md) a los structs de tipos.rkt. Del
+;; catalogo se ignoran los campos que esta etapa no usa.
 
 (require json
          "tipos.rkt")
@@ -70,10 +62,10 @@
   (curso (requerido js 'codigo)
          (requerido js 'creditos)
          (hash-ref js 'carreras '())
+         (requerido js 'area)
          (map jsexpr->grupo (hash-ref js 'grupos '()))
          (requerido js 'matriculable)))
 
-;; {"cursos": [...], ...} -> catalogo
 (define (jsexpr->catalogo js)
   (catalogo (map jsexpr->curso (requerido js 'cursos))))
 

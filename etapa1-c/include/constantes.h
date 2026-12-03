@@ -1,14 +1,11 @@
 #ifndef CONSTANTES_H
 #define CONSTANTES_H
 
-/*
- * Constantes globales del proyecto- Etapa 1.
- */
-
 /* ---- Longitudes de texto ---- */
 #define MAX_LONG_CODIGO          16   /* ej. "CE1101" + margen */
 #define MAX_LONG_NOMBRE          80   /* nombre completo del curso */
 #define MAX_LONG_NOMBRE_CARRERA  60   /* ej. "Ingenieria en Produccion Industrial" */
+#define MAX_LONG_AREA            24   /* ej. "fisica_quimica" */
 
 /* ---- Tamanos de colecciones dentro de un Curso ---- */
 #define MAX_BLOQUES       5    /* bloques de horario por grupo (teoria, lab, etc.) */
@@ -17,11 +14,9 @@
 #define MAX_CARRERAS      2    /* carreras a las que puede pertenecer un curso (el catalogo cubre 2) */
 
 /* ---- Tamano del catalogo e historial ---- */
-#define MAX_CURSOS        150  /* cursos totales en el catalogo (2 carreras x 4 semestres) */
+#define MAX_CURSOS        150  /* cursos totales en el catalogo (2 carreras x 8 semestres) */
 
 /* ---- Lectura de archivos ---- */
-/* Los 3 archivos (catalogo, historial, salida) son JSON: se leen completos
- * a memoria (no linea por linea) y se parsean/serializan desde ahi. */
 #define MAX_LINEA         512      /* buffer generico para strings intermedios (ej. mensajes de error) */
 #define MAX_TAMANO_JSON   131072   /* tamano maximo (bytes) de un archivo JSON de entrada a cargar en memoria */
 
@@ -32,7 +27,6 @@
 #define ERROR_MEMORIA     3   /* se supero algun MAX_* definido arriba */
 
 /* ---- Rutas por defecto (pueden sobreescribirse via argumentos de main) ---- */
-/* Formato acordado por el equipo: JSON para los 3 archivos. */
 #define RUTA_CATALOGO_DEFECTO    "data/catalogo.json"
 #define RUTA_HISTORIAL_DEFECTO   "data/historial.json"
 #define RUTA_SALIDA_DEFECTO      "data/catalogo_salida.json"
